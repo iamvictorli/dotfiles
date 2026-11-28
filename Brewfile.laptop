@@ -1,6 +1,3 @@
-tap "plannotator/tap", trusted: true
-brew "plannotator-tui", trusted: true
-
 brew "jesseduffield/lazydocker/lazydocker", trusted: true
 brew "kitlangton/tap/ghui", trusted: true
 brew "makisuo/tap/maple", trusted: true

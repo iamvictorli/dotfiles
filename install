@@ -68,7 +68,6 @@ PACKAGES=(
   lazygit
   nvim
   pi
-  plannotator
   rex
   ssh
   starship
