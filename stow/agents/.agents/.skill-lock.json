@@ -209,10 +209,10 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
       "skillPath": "skills/engineering/to-tickets/SKILL.md",
-      "skillFolderHash": "f0d279fd436cfd2630f2b612cbb3068f3a745e20",
+      "skillFolderHash": "bf9012dd0781987ec693a52e3820f0dffc954824",
       "installedAt": "2026-07-08T19:03:22.676Z",
-      "updatedAt": "2026-11-27T18:36:35.273Z",
-      "commit": "bbadaa631c37af594e5a05c9cefacd9956136b18"
+      "updatedAt": "2026-11-29T19:13:06.585Z",
+      "commit": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777"
     },
     "wayfinder": {
       "source": "mattpocock/skills",
@@ -363,10 +363,10 @@
       "sourceUrl": "https://github.com/trycua/cua.git",
       "ref": "main",
       "skillPath": "libs/cua-driver/rust/Skills/cua-driver/SKILL.md",
-      "skillFolderHash": "f2ee83667da0aecb43ec26c95aaa21fd3767aad1",
+      "skillFolderHash": "b1f8a6682e851f1ed1132972e3c147ffaaaf796f",
       "installedAt": "2026-10-22T21:24:42.996Z",
-      "updatedAt": "2026-11-28T18:51:34.365Z",
-      "commit": "390a5f6db186fdbb79dafd5cf48474656c6bef88"
+      "updatedAt": "2026-11-29T19:13:07.020Z",
+      "commit": "e47323d19076ecb9120900d848860bdf1b7ed8eb"
     },
     "bro": {
       "source": "backnotprop/bro",
