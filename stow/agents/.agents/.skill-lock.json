@@ -63,9 +63,10 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
       "skillPath": "skills/engineering/implement/SKILL.md",
-      "skillFolderHash": "4804b466ab26c9b9d8d42917547db133d1f20a9f",
+      "skillFolderHash": "40ddffb52da65368e3377acaa3fbc7b5683dc304",
       "installedAt": "2026-06-27T01:39:20.015Z",
-      "updatedAt": "2026-10-07T15:10:36.780Z"
+      "updatedAt": "2026-12-01T18:20:52.498Z",
+      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643"
     },
     "improve-codebase-architecture": {
       "source": "mattpocock/skills",
@@ -172,10 +173,10 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/ChromeDevTools/chrome-devtools-mcp.git",
       "skillPath": "skills/chrome-devtools-cli/SKILL.md",
-      "skillFolderHash": "51f0819fa83e59e26fd0b497c582b1160c03f37b",
+      "skillFolderHash": "546457c9ae1da2c69f3ec9093f1639ae1454b2e2",
       "installedAt": "2026-06-27T02:17:49.871Z",
-      "updatedAt": "2026-11-26T18:58:47.331Z",
-      "commit": "aacf611faf0d329f3c49e4a1f9828864a5c13752"
+      "updatedAt": "2026-12-01T18:20:56.690Z",
+      "commit": "b6f545f72fb9e3dcbb4ac2bf2c119d2351a17ac4"
     },
     "hunk-review": {
       "source": "modem-dev/hunk",
@@ -364,10 +365,10 @@
       "sourceUrl": "https://github.com/trycua/cua.git",
       "ref": "main",
       "skillPath": "libs/cua-driver/rust/Skills/cua-driver/SKILL.md",
-      "skillFolderHash": "cd9dfaadc73cc8a59f0567dc4c5b404a39858d2e",
+      "skillFolderHash": "a79073474f8e05528ef1dc5ec688308d8514c162",
       "installedAt": "2026-10-22T21:24:42.996Z",
-      "updatedAt": "2026-11-30T19:05:23.499Z",
-      "commit": "6dd427892a9e716efb8efb7fe270ab9fed92f700"
+      "updatedAt": "2026-12-01T18:20:57.129Z",
+      "commit": "563c6106f38fd4b977797b1f68a9d28036e6fd52"
     },
     "bro": {
       "source": "backnotprop/bro",
