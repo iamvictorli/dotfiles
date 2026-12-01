@@ -130,6 +130,7 @@ stow -d stow -t ~ -D zsh  # Unstow (remove symlinks)
 
 ## Interesting programs I may or may not pickup
 
+- [Spaceman](https://github.com/anomalyco/spaceman) MacOS Tiling Window Manager
 - [vimium c](https://github.com/gdh1995/vimium-c) vim key bindings for the browser
 - [helix](https://github.com/helix-editor/helix) text editor inspired by neovim and kakoune
 - [mise](https://github.com/jdx/mise), better tool management for dev environments
