@@ -44,10 +44,10 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
       "skillPath": "skills/engineering/domain-modeling/SKILL.md",
-      "skillFolderHash": "db8ef024fb9a7b2022d57289359ae96cff0d8483",
+      "skillFolderHash": "e6ad07cda2c7debcb9cdcf796d6101898b4eb158",
       "installedAt": "2026-06-27T01:39:20.014Z",
-      "updatedAt": "2026-11-25T17:24:09.794Z",
-      "commit": "6f7f7831a625f040a8e06a0e7954826b87ce775a"
+      "updatedAt": "2026-11-30T19:05:23.030Z",
+      "commit": "adadb05629fd2a12717e1db6b4aa698116b6c3c9"
     },
     "grill-with-docs": {
       "source": "mattpocock/skills",
@@ -99,9 +99,10 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
       "skillPath": "skills/engineering/setup-matt-pocock-skills/SKILL.md",
-      "skillFolderHash": "b644b684781fd5baae57f6be000a180a4d4448d7",
+      "skillFolderHash": "edea9f8e67fbcf585ec0f84af6bc9b9f2eadd83f",
       "installedAt": "2026-06-27T01:39:20.017Z",
-      "updatedAt": "2026-10-27T15:10:57.398Z"
+      "updatedAt": "2026-11-30T19:05:23.067Z",
+      "commit": "adadb05629fd2a12717e1db6b4aa698116b6c3c9"
     },
     "tdd": {
       "source": "mattpocock/skills",
@@ -363,10 +364,10 @@
       "sourceUrl": "https://github.com/trycua/cua.git",
       "ref": "main",
       "skillPath": "libs/cua-driver/rust/Skills/cua-driver/SKILL.md",
-      "skillFolderHash": "b1f8a6682e851f1ed1132972e3c147ffaaaf796f",
+      "skillFolderHash": "cd9dfaadc73cc8a59f0567dc4c5b404a39858d2e",
       "installedAt": "2026-10-22T21:24:42.996Z",
-      "updatedAt": "2026-11-29T19:13:07.020Z",
-      "commit": "e47323d19076ecb9120900d848860bdf1b7ed8eb"
+      "updatedAt": "2026-11-30T19:05:23.499Z",
+      "commit": "6dd427892a9e716efb8efb7fe270ab9fed92f700"
     },
     "bro": {
       "source": "backnotprop/bro",
