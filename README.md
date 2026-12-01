@@ -117,12 +117,10 @@ stow -d stow -t ~ -D zsh  # Unstow (remove symlinks)
 
 ## Programs
 
-- [Orb Stack](https://orbstack.dev/), faster and lighter way to run docker containers
-- [IINA](https://iina.io/), modern media player for MacOS
-- [Tailscale](https://tailscale.com/download)
-- [TextSniper](https://textsniper.app/)
-- [1password](https://1password.com/)
-- [Yaak](https://yaak.app/)
+Installed programs are declared per machine in the Brewfiles:
+
+- [Brewfile.laptop](Brewfile.laptop)
+- [Brewfile.homelab](Brewfile.homelab)
 
 ## Font
 
@@ -131,18 +129,24 @@ stow -d stow -t ~ -D zsh  # Unstow (remove symlinks)
 ## Interesting programs I may or may not pickup
 
 - [Spaceman](https://github.com/anomalyco/spaceman) MacOS Tiling Window Manager
-- [vimium c](https://github.com/gdh1995/vimium-c) vim key bindings for the browser
-- [helix](https://github.com/helix-editor/helix) text editor inspired by neovim and kakoune
 - [mise](https://github.com/jdx/mise), better tool management for dev environments
 - [television](https://github.com/alexpasmantier/television), similar to fzf, but with more customization?
 - [dozzle](https://github.com/amir20/dozzle), real time log viewer for containers
 - [dtop](https://github.com/amir20/dtop), Terminal dashboard for Docker monitoring
 - [tuxedo](https://github.com/webstonehq/tuxedo/), A fast, keyboard-driven terminal UI for todo.txt.
-- [Supacode](https://github.com/supabitapp/supacode), Another Terminal, with a focus on coding agents
-- [Bettercmdtab](https://github.com/rokartur/BetterCmdTab), A fast, native window switcher and app launcher for macOS.
-- [Alt Tab MacOS](https://github.com/lwouis/alt-tab-macos), Windows alt-tab on macOS
 
 ## Interesting Paid Products I may or may not pickup
 
 - [TablePlus](https://tableplus.com/)
 - [ProxyMan](https://proxyman.com/)
+
+## Archived
+
+- [vimium c](https://github.com/gdh1995/vimium-c) vim key bindings for the browser
+- [helix](https://github.com/helix-editor/helix) text editor inspired by neovim and kakoune
+- [Supacode](https://github.com/supabitapp/supacode), Another Terminal, with a focus on coding agents
+- [Bettercmdtab](https://github.com/rokartur/BetterCmdTab), A fast, native window switcher and app launcher for macOS.
+- [Alt Tab MacOS](https://github.com/lwouis/alt-tab-macos), Windows alt-tab on macOS
+- [zellij](https://github.com/zellij-org/zellij) a terminal workspace, alternative to tmux
+- [lf](https://github.com/gokcehan/lf) another terminal file manager
+- [nnn](https://github.com/jarun/nnn) terminal file manager
