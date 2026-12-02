@@ -43,9 +43,3 @@ cask "tinycast"
 cask "t3-code@nightly"
 cask "vorssaint"
 cask "yaak"
-
-# TODO: add these apps or not
-# cask "helium-browser"
-# cask "sizzy"
-# cask "webtorrent"
-# cask "orbstack"
