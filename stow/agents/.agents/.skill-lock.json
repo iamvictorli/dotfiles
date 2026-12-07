@@ -335,13 +335,14 @@
       "updatedAt": "2026-10-07T15:10:51.915Z"
     },
     "teach": {
+      "commit": "3e16bfae7f8810fc16e49adce5e7fe0773c79762",
       "installedAt": "2026-06-27T01:39:20.021Z",
-      "skillFolderHash": "3fd617b610e59acbb99644de1ef37e394ff53cd1",
+      "skillFolderHash": "d4df5a54aa4c4d5f105c0822446896f296d23867",
       "skillPath": "skills/productivity/teach/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-10-07T15:11:07.494Z"
+      "updatedAt": "2026-12-06T22:08:23.498Z"
     },
     "to-questionnaire": {
       "installedAt": "2026-08-05T13:20:33.680Z",
