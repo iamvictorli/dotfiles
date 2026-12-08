@@ -62,15 +62,15 @@
       "updatedAt": "2026-10-29T17:46:50.813Z"
     },
     "cua-driver": {
-      "commit": "0b7a14ae514900f65eae7da871795c2e09a86823",
+      "commit": "acc0cac46038a144423292da1791fccf1c9cc0e3",
       "installedAt": "2026-10-22T21:24:42.996Z",
       "ref": "main",
-      "skillFolderHash": "a9508718771b0b1d9cb9f51db9ca900c7e4bcee4",
+      "skillFolderHash": "78d776645d5b379a651da234a49ef59527cfc4e7",
       "skillPath": "libs/cua-driver/rust/Skills/cua-driver/SKILL.md",
       "source": "trycua/cua",
       "sourceType": "github",
       "sourceUrl": "https://github.com/trycua/cua.git",
-      "updatedAt": "2026-12-05T16:03:50.713Z"
+      "updatedAt": "2026-12-08T17:25:14.535Z"
     },
     "design-artifact": {
       "installedAt": "2026-08-06T16:43:15.151Z",
@@ -307,14 +307,14 @@
       "updatedAt": "2026-12-04T19:11:58.343Z"
     },
     "setup-matt-pocock-skills": {
-      "commit": "5da0a4333732cf4228a9a8cdb3559d0032ae96ef",
+      "commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
       "installedAt": "2026-06-27T01:39:20.017Z",
-      "skillFolderHash": "131dbe69c098a7de16ab3f765d293db1fcc1324a",
+      "skillFolderHash": "7379433cdc4d65a022cf6747153be29e38a54fbf",
       "skillPath": "skills/engineering/setup-matt-pocock-skills/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-12-04T19:11:58.381Z"
+      "updatedAt": "2026-12-07T19:51:45.077Z"
     },
     "show-me": {
       "installedAt": "2026-08-15T21:01:24.850Z",
