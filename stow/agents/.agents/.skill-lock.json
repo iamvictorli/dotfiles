@@ -2,14 +2,14 @@
   "dismissed": {},
   "skills": {
     "ask-matt": {
-      "commit": "5da0a4333732cf4228a9a8cdb3559d0032ae96ef",
+      "commit": "de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e",
       "installedAt": "2026-06-27T02:14:50.303Z",
-      "skillFolderHash": "b1734482407b989385050967838059194c527f3e",
+      "skillFolderHash": "5335e4c6f4d929dbc85083247dab246859da1f8b",
       "skillPath": "skills/engineering/ask-matt/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-12-04T19:11:58.157Z"
+      "updatedAt": "2026-12-10T18:28:59.514Z"
     },
     "bro": {
       "installedAt": "2026-11-02T19:23:37.793Z",
@@ -31,14 +31,14 @@
       "updatedAt": "2026-08-15T21:01:28.224Z"
     },
     "chrome-devtools-cli": {
-      "commit": "dff6128a7aca57ad2b8655285adeacd00a1b4d5f",
+      "commit": "41ddbb1cd38e90378930374737c8f6bc6009be1c",
       "installedAt": "2026-06-27T02:17:49.871Z",
-      "skillFolderHash": "49f6b5f398371cabef22a633eb5044966238d8fc",
+      "skillFolderHash": "0ee3edde39369447a6900eb1fd3b05b63fdede2c",
       "skillPath": "skills/chrome-devtools-cli/SKILL.md",
       "source": "ChromeDevTools/chrome-devtools-mcp",
       "sourceType": "github",
       "sourceUrl": "https://github.com/ChromeDevTools/chrome-devtools-mcp.git",
-      "updatedAt": "2026-12-03T18:58:47.812Z"
+      "updatedAt": "2026-12-10T18:28:59.566Z"
     },
     "code-review": {
       "commit": "58af1d77d729302e277e034758973e42561a63f8",
@@ -62,15 +62,15 @@
       "updatedAt": "2026-10-29T17:46:50.813Z"
     },
     "cua-driver": {
-      "commit": "7e9c031abb47f67e11844e32c46c4ccd46f6afc9",
+      "commit": "ce0546921137ffaaeaa7c267c4157d2ba53be746",
       "installedAt": "2026-10-22T21:24:42.996Z",
       "ref": "main",
-      "skillFolderHash": "be41b21eb18ae945dd52515c7583dc98995ddd8a",
+      "skillFolderHash": "a725274a62efda2279bef895afe63e2934f4bb0f",
       "skillPath": "libs/cua-driver/rust/Skills/cua-driver/SKILL.md",
       "source": "trycua/cua",
       "sourceType": "github",
       "sourceUrl": "https://github.com/trycua/cua.git",
-      "updatedAt": "2026-12-10T04:44:12.797Z"
+      "updatedAt": "2026-12-10T18:29:00.050Z"
     },
     "design-artifact": {
       "installedAt": "2026-08-06T16:43:15.151Z",
