@@ -31,14 +31,14 @@
       "updatedAt": "2026-08-15T21:01:28.224Z"
     },
     "chrome-devtools-cli": {
-      "commit": "41ddbb1cd38e90378930374737c8f6bc6009be1c",
+      "commit": "09ccf1c00bcbe3fa8d4d89fd1313c6cca69bc0e9",
       "installedAt": "2026-06-27T02:17:49.871Z",
-      "skillFolderHash": "0ee3edde39369447a6900eb1fd3b05b63fdede2c",
+      "skillFolderHash": "8957620b80e7b5c7a26b2c441c8d404353cb9ce9",
       "skillPath": "skills/chrome-devtools-cli/SKILL.md",
       "source": "ChromeDevTools/chrome-devtools-mcp",
       "sourceType": "github",
       "sourceUrl": "https://github.com/ChromeDevTools/chrome-devtools-mcp.git",
-      "updatedAt": "2026-12-10T18:28:59.566Z"
+      "updatedAt": "2026-12-11T18:14:43.435Z"
     },
     "code-review": {
       "commit": "58af1d77d729302e277e034758973e42561a63f8",
@@ -62,15 +62,15 @@
       "updatedAt": "2026-10-29T17:46:50.813Z"
     },
     "cua-driver": {
-      "commit": "ce0546921137ffaaeaa7c267c4157d2ba53be746",
+      "commit": "c2682cdced1d5636cff59624dc5eb8318a0636ba",
       "installedAt": "2026-10-22T21:24:42.996Z",
       "ref": "main",
-      "skillFolderHash": "a725274a62efda2279bef895afe63e2934f4bb0f",
+      "skillFolderHash": "ed7fcef83f2410bf073390726ce2b5d43df1b5b5",
       "skillPath": "libs/cua-driver/rust/Skills/cua-driver/SKILL.md",
       "source": "trycua/cua",
       "sourceType": "github",
       "sourceUrl": "https://github.com/trycua/cua.git",
-      "updatedAt": "2026-12-10T18:29:00.050Z"
+      "updatedAt": "2026-12-11T18:14:43.887Z"
     },
     "design-artifact": {
       "installedAt": "2026-08-06T16:43:15.151Z",
@@ -326,13 +326,14 @@
       "updatedAt": "2026-09-17T14:38:36.796Z"
     },
     "tdd": {
+      "commit": "26fa27ad68141638ee4bc87a99b37dbca79a13da",
       "installedAt": "2026-06-27T01:39:20.017Z",
-      "skillFolderHash": "667dbdd00c09d0e2189e082986e6a4d61a67c2a6",
+      "skillFolderHash": "c1721392e602fd19c205036c1e79a375ffca7690",
       "skillPath": "skills/engineering/tdd/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-10-07T15:10:51.915Z"
+      "updatedAt": "2026-12-11T18:14:43.393Z"
     },
     "teach": {
       "commit": "3e16bfae7f8810fc16e49adce5e7fe0773c79762",
