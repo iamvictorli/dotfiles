@@ -62,15 +62,15 @@
       "updatedAt": "2026-10-29T17:46:50.813Z"
     },
     "cua-driver": {
-      "commit": "c2682cdced1d5636cff59624dc5eb8318a0636ba",
+      "commit": "cdf77740f13ef9df1a910d509d1500b29dd2c95e",
       "installedAt": "2026-10-22T21:24:42.996Z",
       "ref": "main",
-      "skillFolderHash": "ed7fcef83f2410bf073390726ce2b5d43df1b5b5",
+      "skillFolderHash": "6d99c6d9c489fb36e0001eb3e71ec908c81baafd",
       "skillPath": "libs/cua-driver/rust/Skills/cua-driver/SKILL.md",
       "source": "trycua/cua",
       "sourceType": "github",
       "sourceUrl": "https://github.com/trycua/cua.git",
-      "updatedAt": "2026-12-11T18:14:43.887Z"
+      "updatedAt": "2026-12-13T04:53:00.349Z"
     },
     "design-artifact": {
       "installedAt": "2026-08-06T16:43:15.151Z",
@@ -307,14 +307,14 @@
       "updatedAt": "2026-12-04T19:11:58.343Z"
     },
     "setup-matt-pocock-skills": {
-      "commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
+      "commit": "8497ce434abe59d36dc159ef47d46b4f84912c4f",
       "installedAt": "2026-06-27T01:39:20.017Z",
-      "skillFolderHash": "7379433cdc4d65a022cf6747153be29e38a54fbf",
+      "skillFolderHash": "d14c4967adc140222e740cacb0080c1e1bad83b3",
       "skillPath": "skills/engineering/setup-matt-pocock-skills/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-12-07T19:51:45.077Z"
+      "updatedAt": "2026-12-13T04:52:59.898Z"
     },
     "show-me": {
       "installedAt": "2026-08-15T21:01:24.850Z",
@@ -374,14 +374,14 @@
       "updatedAt": "2026-11-29T19:13:06.585Z"
     },
     "wayfinder": {
-      "commit": "5da0a4333732cf4228a9a8cdb3559d0032ae96ef",
+      "commit": "8497ce434abe59d36dc159ef47d46b4f84912c4f",
       "installedAt": "2026-07-08T19:03:22.677Z",
-      "skillFolderHash": "c07afab997657c6a95f4a26bc335d6bc431e81a9",
+      "skillFolderHash": "1ff04a2f61432554ac7cac676c0b01e682474dd6",
       "skillPath": "skills/engineering/wayfinder/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-12-04T19:11:58.409Z"
+      "updatedAt": "2026-12-13T04:52:59.932Z"
     },
     "write-discoverable-code": {
       "installedAt": "2026-07-25T16:29:39.293Z",
