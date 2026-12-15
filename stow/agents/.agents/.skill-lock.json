@@ -218,14 +218,14 @@
       "updatedAt": "2026-12-09T08:29:28.468Z"
     },
     "implement": {
-      "commit": "5da0a4333732cf4228a9a8cdb3559d0032ae96ef",
+      "commit": "4cf254eb8ad1036500595515332f8b3030c25cce",
       "installedAt": "2026-06-27T01:39:20.015Z",
-      "skillFolderHash": "32be9fae74e687e927c5ed2c7ebe72e8ba40180b",
+      "skillFolderHash": "13f634ff0bde6f39cc7dc02bd775e9b685b70178",
       "skillPath": "skills/engineering/implement/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-12-04T19:11:58.223Z"
+      "updatedAt": "2026-12-15T18:17:33.928Z"
     },
     "implement-spec": {
       "commit": "f72828b1963140a33111a18bb3c4c64ebac305bc",
