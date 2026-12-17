@@ -31,14 +31,14 @@
       "updatedAt": "2026-08-15T21:01:28.224Z"
     },
     "chrome-devtools-cli": {
-      "commit": "09ccf1c00bcbe3fa8d4d89fd1313c6cca69bc0e9",
+      "commit": "aba1d7e97d8aacae208fcc1622a58a3f160cb6d3",
       "installedAt": "2026-06-27T02:17:49.871Z",
-      "skillFolderHash": "8957620b80e7b5c7a26b2c441c8d404353cb9ce9",
+      "skillFolderHash": "ba9ecd97e13f4fba09954c56d5cc68b9c2f26e20",
       "skillPath": "skills/chrome-devtools-cli/SKILL.md",
       "source": "ChromeDevTools/chrome-devtools-mcp",
       "sourceType": "github",
       "sourceUrl": "https://github.com/ChromeDevTools/chrome-devtools-mcp.git",
-      "updatedAt": "2026-12-11T18:14:43.435Z"
+      "updatedAt": "2026-12-17T19:07:32.295Z"
     },
     "code-review": {
       "commit": "665a2d04a818b88e57e5f535f958794134857c25",
@@ -374,14 +374,14 @@
       "updatedAt": "2026-11-29T19:13:06.585Z"
     },
     "wayfinder": {
-      "commit": "8497ce434abe59d36dc159ef47d46b4f84912c4f",
+      "commit": "61703f8f71d668e40369940cc95e0d758d02e67b",
       "installedAt": "2026-07-08T19:03:22.677Z",
-      "skillFolderHash": "1ff04a2f61432554ac7cac676c0b01e682474dd6",
+      "skillFolderHash": "d1a09107256c675ba10ad0947ca14f348e68accd",
       "skillPath": "skills/engineering/wayfinder/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-12-13T04:52:59.932Z"
+      "updatedAt": "2026-12-17T19:07:32.284Z"
     },
     "write-discoverable-code": {
       "installedAt": "2026-07-25T16:29:39.293Z",
