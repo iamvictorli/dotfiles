@@ -268,8 +268,9 @@ refresh_opensrc_repo_if_commit_changed() {
   # `opensrc fetch owner/repo` does not refresh an existing cached checkout; if
   # the expected cache path already exists, opensrc reports it as cached and
   # leaves it alone. Fetch changed repos into a brand-new temporary cache first
-  # so a failed clone cannot destroy the existing source.
-  if ! OPENSRC_HOME="$tmp_home" opensrc fetch "$repo" | sed '/^[[:space:]]*[0-9][0-9]* fetched[[:space:]]*$/d'; then
+  # so a failed clone cannot destroy the existing source. Private repos need
+  # GITHUB_TOKEN; fall back to the gh login, or to no token if gh is unavailable.
+  if ! OPENSRC_HOME="$tmp_home" GITHUB_TOKEN="${GITHUB_TOKEN:-$(gh auth token 2>/dev/null)}" opensrc fetch "$repo" | sed '/^[[:space:]]*[0-9][0-9]* fetched[[:space:]]*$/d'; then
     rm -rf "$tmp_home"
     return 1
   fi
