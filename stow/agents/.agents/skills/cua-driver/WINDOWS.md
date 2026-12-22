@@ -47,15 +47,6 @@ strict no-foreground:
 > `delivery_mode:"foreground"` (the rung where fronting is explicitly opted
 > into). A `background` call will never raise, restack, flash, or steal focus.
 
-> **Removed: the legacy `"auto"` mode.** Earlier builds had a third
-> Windows-only `dispatch:"auto"` mode (silent SendInput fallback on
-> known-problematic targets). It was removed in the macOS-alignment pass
-> because it could front the target _without the caller opting in_:
-> breaking the no-foreground contract macOS guarantees. Any unrecognised
-> value (including a stray `"auto"`) now resolves to `"background"`. If you
-> have notes/snippets that pass `dispatch:"auto"`, switch to an explicit
-> `delivery_mode:"foreground"` for the cases that need fronting.
-
 ### Always try `delivery_mode:"background"` first
 
 The hit-test fallback above means **`delivery_mode:"background"` is the correct
@@ -264,17 +255,20 @@ best-effort: `SetForegroundWindow` from non-UIAccess processes is subject
 to Windows' foreground-lock and may silently no-op: failures are logged
 at `tracing::trace!` and not surfaced as errors.
 
-**Background key chords are refused on Windows.** `hotkey`, and
-`press_key` with `modifiers`, deliver background keys with
-`PostMessage(WM_KEYDOWN/UP)`. A posted modifier never updates
-`GetKeyState`, which classic Win32 controls, `TranslateAccelerator`,
-Chromium's renderer and most toolkits read, so the chord would land as its
-bare key (Ctrl+Z typing `z` into classic Notepad). A
-`delivery_mode:"background"` chord therefore returns
-`background_unavailable` (`event_kind:"key_combo"`); retry that one action
-with `delivery_mode:"foreground"`, which uses SendInput and sets real
-modifier state. XAML/UWP `hotkey` targets keep their UIA accelerator route,
-and a WPF window that already holds foreground keeps the posted route.
+**Background shortcuts on Windows.** For a classic Win32 menu shortcut,
+pass `pid` and `window_id` to `hotkey` without an element or coordinates.
+For example, `"keys":["ctrl","s"]` can invoke an enabled Save item that
+displays Ctrl+S. The driver matches Ctrl with an optional Shift and one
+ASCII letter or digit. It posts the unique menu command without opening
+the menu. Verify the effect from fresh state before retrying.
+
+Posting modifier keys leaves `GetKeyState` unchanged, so a chord can land
+as a bare key (Ctrl+Z typing `z` into classic Notepad). When no background
+route is available, `hotkey` and `press_key` with modifiers return
+`background_unavailable` (`event_kind:"key_combo"`). Retry with
+`delivery_mode:"foreground"` only if the user allows the window to come
+forward. XAML/UWP `hotkey` targets keep their UIA accelerator route, and a
+WPF window that already holds foreground keeps the posted route.
 
 **`modifier` on a _background_ click is a Windows residual.** A
 backgrounded click delivers through UIA `Invoke` or `PostMessage`, and
@@ -391,13 +385,10 @@ When a cua-driver surprises you, diagnose cua-driver first:
   element px action (x,y clicks off the screenshot) on visible content
   (acceptable for exploration; pair with screenshots).
 - **Empty tree, or a snapshot with no image?** `get_window_state`
-  returns **both** the UIA tree and a screenshot by default: there is no
-  capture mode to pick. If the tree came back empty, the response is
+  returns **both** the UIA tree and a screenshot by default.
+  If the tree came back empty, the response is
   `degraded` (no UIA provider: retry once for lazy trees, see the note
-  above); act by **px** off the screenshot in the same response. The
-  `capture_mode` param is **deprecated and ignored**: it's still accepted
-  so old callers don't error, but both the tree and the image come back
-  regardless of what you pass.
+  above). Act by **px** off the screenshot in the same response.
 - **Need full-display capture?** Use `get_desktop_state` only for a desktop
   coordinate loop. To verify a specific window, use
   `get_window_state(pid, window_id)` instead; it works while backgrounded.
