@@ -1,2 +1,3 @@
 --no-js-runtimes
---js-runtimes node
+# Absolute path: IINA runs its bundled yt-dlp with a minimal PATH, and yt-dlp does not expand ~ here.
+--js-runtimes node:/Users/victor/.vite-plus/bin/node
