@@ -129,6 +129,8 @@ Installed programs are declared per machine in the Brewfiles:
 ## Interesting programs I may or may not pickup
 
 - [Spaceman](https://github.com/anomalyco/spaceman) MacOS Tiling Window Manager
+- [Rift](https://github.com/acsandmann/rift) Another tiling window manager for MacOS
+- [OmniWM](https://github.com/OmniNull/OmniWM) Another Tiling Window Manager
 - [mise](https://github.com/jdx/mise), better tool management for dev environments
 - [television](https://github.com/alexpasmantier/television), similar to fzf, but with more customization?
 - [dozzle](https://github.com/amir20/dozzle), real time log viewer for containers

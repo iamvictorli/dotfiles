@@ -62,15 +62,15 @@
       "updatedAt": "2026-10-29T17:46:50.813Z"
     },
     "cua-driver": {
-      "commit": "4cf5e5d46ad7956aba10407a97cf8f5b27dd437f",
+      "commit": "fe6c59ee45cceb422aa82d62fcff1ebcbe2c2b46",
       "installedAt": "2026-10-22T21:24:42.996Z",
       "ref": "main",
-      "skillFolderHash": "4527c3df15e75076a65579f049d50a6a7dab18e5",
+      "skillFolderHash": "dacbb269e3fb5c0f3fd5b2dac2734e1bf03baf44",
       "skillPath": "libs/cua-driver/rust/Skills/cua-driver/SKILL.md",
       "source": "trycua/cua",
       "sourceType": "github",
       "sourceUrl": "https://github.com/trycua/cua.git",
-      "updatedAt": "2026-12-23T17:16:33.591Z"
+      "updatedAt": "2026-12-25T06:21:18.757Z"
     },
     "design-artifact": {
       "installedAt": "2026-08-06T16:43:15.151Z",
