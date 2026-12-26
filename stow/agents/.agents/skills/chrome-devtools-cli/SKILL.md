@@ -1,7 +1,6 @@
 ---
 name: chrome-devtools-cli
 description: Use this skill to write shell scripts or run shell commands to automate tasks in the browser or otherwise use Chrome DevTools via CLI.
-disable-model-invocation: true
 ---
 
 Automate Chrome via `chrome-devtools <tool> [args] [flags]`. First-time setup: [references/installation.md](references/installation.md).

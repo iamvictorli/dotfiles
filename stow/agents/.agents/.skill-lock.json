@@ -31,14 +31,14 @@
       "updatedAt": "2026-08-15T21:01:28.224Z"
     },
     "chrome-devtools-cli": {
-      "commit": "aba1d7e97d8aacae208fcc1622a58a3f160cb6d3",
+      "commit": "2b6ac5072dec6da8b4812b135739c0e103f09f6f",
       "installedAt": "2026-06-27T02:17:49.871Z",
-      "skillFolderHash": "ba9ecd97e13f4fba09954c56d5cc68b9c2f26e20",
+      "skillFolderHash": "1e3cf846ce3afe89674552799a0511a8ad6b3760",
       "skillPath": "skills/chrome-devtools-cli/SKILL.md",
       "source": "ChromeDevTools/chrome-devtools-mcp",
       "sourceType": "github",
       "sourceUrl": "https://github.com/ChromeDevTools/chrome-devtools-mcp.git",
-      "updatedAt": "2026-12-17T19:07:32.295Z"
+      "updatedAt": "2026-12-25T20:48:54.709Z"
     },
     "code-review": {
       "commit": "665a2d04a818b88e57e5f535f958794134857c25",
@@ -62,15 +62,15 @@
       "updatedAt": "2026-10-29T17:46:50.813Z"
     },
     "cua-driver": {
-      "commit": "fe6c59ee45cceb422aa82d62fcff1ebcbe2c2b46",
+      "commit": "cc34d0a35fde65cf2e30ca35fb38b2e023964ab4",
       "installedAt": "2026-10-22T21:24:42.996Z",
       "ref": "main",
-      "skillFolderHash": "dacbb269e3fb5c0f3fd5b2dac2734e1bf03baf44",
+      "skillFolderHash": "784953821bc50a9a18447d91e385e21f372c91f8",
       "skillPath": "libs/cua-driver/rust/Skills/cua-driver/SKILL.md",
       "source": "trycua/cua",
       "sourceType": "github",
       "sourceUrl": "https://github.com/trycua/cua.git",
-      "updatedAt": "2026-12-25T06:21:18.757Z"
+      "updatedAt": "2026-12-25T20:48:54.722Z"
     },
     "design-artifact": {
       "installedAt": "2026-08-06T16:43:15.151Z",
