@@ -65,15 +65,15 @@
       "updatedAt": "2026-12-29T17:52:16.571Z"
     },
     "cua-driver": {
-      "commit": "df7e742ad1e9110cfe0e176da13aa8c9af76c724",
+      "commit": "e16061327b0f23735608755f4f25d9e0f209893e",
       "installedAt": "2026-10-22T21:24:42.996Z",
       "ref": "main",
-      "skillFolderHash": "e1a9901b8a5fb9f71562c919eacddd74fd271600",
+      "skillFolderHash": "1bc5c1c8d10999b5598c9ed618746ddb49a0b2dc",
       "skillPath": "libs/cua-driver/rust/Skills/cua-driver/SKILL.md",
       "source": "trycua/cua",
       "sourceType": "github",
       "sourceUrl": "https://github.com/trycua/cua.git",
-      "updatedAt": "2026-12-30T18:23:56.137Z"
+      "updatedAt": "2026-12-31T19:53:39.313Z"
     },
     "design-artifact": {
       "installedAt": "2026-08-06T16:43:15.151Z",
@@ -217,14 +217,14 @@
       "updatedAt": "2026-08-06T16:43:15.153Z"
     },
     "hunk-review": {
-      "commit": "924f95a1fec4d554ce61abae61e3a75333820809",
+      "commit": "8ff50423473df0362641fc206ebb168d27b29320",
       "installedAt": "2026-07-03T00:04:14.652Z",
-      "skillFolderHash": "c45ac3542d8dffa608a408c838552f8ea7b8f8f3",
+      "skillFolderHash": "f0515fa125729451d45041ac34be06b5be5f0e20",
       "skillPath": "packages/hunk/skills/hunk-review/SKILL.md",
       "source": "modem-dev/hunk",
       "sourceType": "github",
       "sourceUrl": "https://github.com/modem-dev/hunk.git",
-      "updatedAt": "2026-12-09T08:29:28.468Z"
+      "updatedAt": "2026-12-31T19:53:39.324Z"
     },
     "implement": {
       "commit": "558baad362af1352fb24c7998d758ba15ed8d581",
